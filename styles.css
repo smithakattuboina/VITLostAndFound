@@ -1,0 +1,22 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9fafc;
+}
+
+h1, h2, h3 {
+    color: #004aad;
+    font-weight: 600;
+}
+
+.stButton>button {
+    background-color: #004aad;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 8px 20px;
+}
+
+.stTextInput>div>div>input {
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+}
